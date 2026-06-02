@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Books & Friends",
+    "slug": "books-and-friends",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.booksandfriends.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f6f5f0"
+      },
+      "package": "com.booksandfriends.app"
+    },
+    "plugins": []
+  }
+}
